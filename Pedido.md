@@ -4,9 +4,9 @@
 
 ## Consulta
 ### Estória
->  **Eu, como** Micro Serviço de Usuário do Sistema de E-commerce IBM,
+>  **Eu, como** Micro Serviço de Usuário do Sistema de E-commerce ,
 >
->  **Quero** consultar um pedido e obter todos os dados no sistema IBM Shop.
+>  **Quero** consultar um pedido e obter todos os dados no sistema.
 
 ---
 
@@ -47,7 +47,7 @@ Deve retornar todos os pedidos de um usuário com a lista de ``detalhe_pedido`` 
                 {
                     "id": 2,
                     "Produto": {
-                        "nomeProduto": "Mousepad IBM",
+                        "nomeProduto": "Mousepad",
                         "valorUnitario": 150.00
                     },
                     "quantidade": 2,
@@ -131,7 +131,7 @@ Deve retornar um JSON com as informações do pedido e a lista de ``detalhe_pedi
                 {
                     "id": 2,
                     "Produto": {
-                        "nomeProduto": "Mousepad IBM",
+                        "nomeProduto": "Mousepad",
                         "valorUnitario": 150.00
                     },
                     "quantidade": 2,
@@ -184,7 +184,7 @@ Deve retornar um código adequado e um JSON com a lista de Pedidos onde, para ca
                 {
                     "id": 2,
                     "Produto": {
-                        "nomeProduto": "Mousepad IBM",
+                        "nomeProduto": "Mousepad",
                         "valorUnitario": 150.00
                     },
                     "quantidade": 2,
@@ -235,9 +235,9 @@ Deve retornar uma mensagem e um código adequado.
 
 ## Manutenção
 ### Estória
->  **Eu, como** Micro Serviço de Usuário do Sistema de E-commerce IBM,
+>  **Eu, como** Micro Serviço de Usuário do Sistema de E-commerce,
 >
->  **Quero** realizar a manutenção de pedidos no sistema IBM Shop.
+>  **Quero** realizar a manutenção de pedidos no sistema.
 
 ---
 
