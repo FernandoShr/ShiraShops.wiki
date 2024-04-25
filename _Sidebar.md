@@ -7,7 +7,7 @@
 - Products API
     - [Categoria](https://github.com/FernandoShr/ShiraShops/wiki/Categoria)
     - [Subcategoria](https://github.com/FernandoShr/ShiraShops/wiki/Subcategoria)
-    - [Produto]()
+    - [Produto](https://github.com/FernandoShr/ShiraShops/wiki/Produto)
 - Shopping API
     - [Pedido]()
     - [Spring Cloud]()
