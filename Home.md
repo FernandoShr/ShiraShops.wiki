@@ -1,5 +1,5 @@
 **SIDEBAR**
-- [Home](https://github.ibm.com/Caio-Figueiredo-de-Souza/ibmshop-wiki/wiki/)
+- [Home](https://github.com/FernandoShr/ShiraShops/wiki)
 - [Documentação](https://github.ibm.com/Caio-Figueiredo-de-Souza/ibmshop-wiki/wiki/Documentacao)
 - User API
     - [Usuario](https://github.ibm.com/Caio-Figueiredo-de-Souza/ibmshop-wiki/wiki/Usuario)
