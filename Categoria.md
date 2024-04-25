@@ -4,8 +4,8 @@
 
 ## Consulta
 ### Estória
-> **Eu, como** Usuário do Sistema E-commerce IBM Shop,  
-> **Quero** consultar uma categoria e obter todos os dados no sistema IBM Shop.
+> **Eu, como** Usuário do Sistema E-commerce,  
+> **Quero** consultar uma categoria e obter todos os dados no sistema.
 
 ---
 
@@ -32,8 +32,8 @@ Deve retornar um código de sucesso e uma lista vazia.
 
 ## Manutenção
 ### Estória
-> **Eu, como** Usuário do Sistema E-commerce IBM Shop,  
-> **Quero** realizar a manutenção das categorias do sistema IBM Shop.
+> **Eu, como** Usuário do Sistema E-commerce,  
+> **Quero** realizar a manutenção das categorias do sistema.
 
 ---
 
