@@ -2,7 +2,7 @@
 - [Home](https://github.com/FernandoShr/ShiraShops/wiki)
 - [Documentação]()
 - User API
-    - [Usuario]()
+    - [Usuario](https://github.com/FernandoShr/ShiraShops/wiki/Usuario)
     - [Endereco]()
 - Products API
     - [Categoria](https://github.com/FernandoShr/ShiraShops/wiki/Categoria)
