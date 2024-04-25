@@ -5,7 +5,7 @@
     - [Usuario](https://github.ibm.com/Caio-Figueiredo-de-Souza/ibmshop-wiki/wiki/Usuario)
     - [Endereco](https://github.ibm.com/Caio-Figueiredo-de-Souza/ibmshop-wiki/wiki/Endereco)
 - Products API
-    - [Categoria](https://github.ibm.com/Caio-Figueiredo-de-Souza/ibmshop-wiki/wiki/Categoria)
+    - [Categoria](https://github.com/FernandoShr/ShiraShops/wiki/Categoria)
     - [Subcategoria](https://github.ibm.com/Caio-Figueiredo-de-Souza/ibmshop-wiki/wiki/Subcategoria)
     - [Produto](https://github.ibm.com/Caio-Figueiredo-de-Souza/ibmshop-wiki/wiki/Produto)
 - Shopping API
