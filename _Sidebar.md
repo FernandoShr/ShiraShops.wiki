@@ -11,7 +11,7 @@
 - Shopping API
     - [Pedido](https://github.com/FernandoShr/ShiraShops/wiki/Pedido)
     - [Spring Cloud](https://github.com/FernandoShr/ShiraShops/wiki/Spring-Cloud)
-    - [RabbitMQ]()
+    - [RabbitMQ](https://github.com/FernandoShr/ShiraShops/wiki/RabbitMQ)
 - Discount API
     - [Cupom]()
     - [Desconto]()
