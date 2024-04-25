@@ -9,7 +9,7 @@
     - [Subcategoria](https://github.com/FernandoShr/ShiraShops/wiki/Subcategoria)
     - [Produto](https://github.com/FernandoShr/ShiraShops/wiki/Produto)
 - Shopping API
-    - [Pedido]()
+    - [Pedido](https://github.com/FernandoShr/ShiraShops/wiki/Pedido)
     - [Spring Cloud]()
     - [RabbitMQ]()
 - Discount API
