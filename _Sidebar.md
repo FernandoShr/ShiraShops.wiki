@@ -1,21 +1,21 @@
 **SIDEBAR**
 - [Home](https://github.com/FernandoShr/ShiraShops/wiki)
-- [Documentação](https://github.ibm.com/Caio-Figueiredo-de-Souza/ibmshop-wiki/wiki/Documentacao)
+- [Documentação]()
 - User API
-    - [Usuario](https://github.ibm.com/Caio-Figueiredo-de-Souza/ibmshop-wiki/wiki/Usuario)
-    - [Endereco](https://github.ibm.com/Caio-Figueiredo-de-Souza/ibmshop-wiki/wiki/Endereco)
+    - [Usuario]()
+    - [Endereco]()
 - Products API
     - [Categoria](https://github.com/FernandoShr/ShiraShops/wiki/Categoria)
-    - [Subcategoria](https://github.ibm.com/Caio-Figueiredo-de-Souza/ibmshop-wiki/wiki/Subcategoria)
-    - [Produto](https://github.ibm.com/Caio-Figueiredo-de-Souza/ibmshop-wiki/wiki/Produto)
+    - [Subcategoria](https://github.com/FernandoShr/ShiraShops/wiki/Subcategoria)
+    - [Produto]()
 - Shopping API
-    - [Pedido](https://github.ibm.com/Caio-Figueiredo-de-Souza/ibmshop-wiki/wiki/Pedido)
-    - [Spring Cloud](https://github.ibm.com/Caio-Figueiredo-de-Souza/ibmshop-wiki/wiki/Spring-Cloud)
-    - [RabbitMQ](https://github.ibm.com/Caio-Figueiredo-de-Souza/ibmshop-wiki/wiki/RabbitMQ)
+    - [Pedido]()
+    - [Spring Cloud]()
+    - [RabbitMQ]()
 - Discount API
-    - [Cupom](https://github.ibm.com/Caio-Figueiredo-de-Souza/ibmshop-wiki/wiki/Cupom)
-    - [Desconto](https://github.ibm.com/Caio-Figueiredo-de-Souza/ibmshop-wiki/wiki/Desconto)
-    - [Cache](https://github.ibm.com/Caio-Figueiredo-de-Souza/ibmshop-wiki/wiki/Cache)
-    - [Recomendações](https://github.ibm.com/Caio-Figueiredo-de-Souza/ibmshop-wiki/wiki/Recomendacao)
+    - [Cupom]()
+    - [Desconto]()
+    - [Cache]()
+    - [Recomendações]()
 - Security API
-    - [Security Service](https://github.ibm.com/Caio-Figueiredo-de-Souza/ibmshop-wiki/wiki/Security-Service)
+    - [Security Service]()
