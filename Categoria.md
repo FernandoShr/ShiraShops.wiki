@@ -2,24 +2,6 @@
 
 ---
 
-# Sumário
-1. [Modelo de Banco de Dados](https://github.ibm.com/Caio-Figueiredo-de-Souza/ibmshop-wiki/wiki/Categoria#modelo-de-banco-de-dados)
-2. [Consulta](https://github.ibm.com/Caio-Figueiredo-de-Souza/ibmshop-wiki/wiki/Categoria#consulta)
-    - [Cenário 1: Consultar todas as categorias](https://github.ibm.com/Caio-Figueiredo-de-Souza/ibmshop-wiki/wiki/Categoria#cen%C3%A1rio-1-consultar-todas-as-categorias)
-3. [Manutenção](https://github.ibm.com/Caio-Figueiredo-de-Souza/ibmshop-wiki/wiki/Categoria#manuten%C3%A7%C3%A3o)
-    - [Cenário 1: Cadastrar categoria](https://github.ibm.com/Caio-Figueiredo-de-Souza/ibmshop-wiki/wiki/Categoria#cen%C3%A1rio-1-cadastrar-categoria)
-    - [Cenário 2: Atualizar categoria](https://github.ibm.com/Caio-Figueiredo-de-Souza/ibmshop-wiki/wiki/Categoria#cen%C3%A1rio-2-atualizar-categoria)
-    - [Cenário 3: Deletar categoria](https://github.ibm.com/Caio-Figueiredo-de-Souza/ibmshop-wiki/wiki/Categoria#cen%C3%A1rio-3-deletar-categoria)
-
----
-
-## Modelo de Banco de Dados
-Aqui vocês podem encontrar todas as entidades do banco de dados, seus atributos e os seus relacionamentos.
-
-![Modelo DB V004 - Atibuto 'ativo' em Produto](https://github.ibm.com/Caio-Figueiredo-de-Souza/ibmshop-wiki/wiki/resources/images/database/modelo_db.png?raw=true)
-
----
-
 ## Consulta
 ### Estória
 > **Eu, como** Usuário do Sistema E-commerce IBM Shop,  
