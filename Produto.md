@@ -4,8 +4,8 @@
 
 ## Consulta
 ### Estória
-> **Eu, como** Microsserviço de Produto do Sistema E-commerce IBM Shop,  
-> **Quero** consultar um produto e obter todos os dados no sistema IBM Shop.
+> **Eu, como** Microsserviço de Produto do Sistema E-commerce,  
+> **Quero** consultar um produto e obter todos os dados no sistema.
 
 ---
 
@@ -140,8 +140,8 @@ Deve retornar um código de erro e uma mensagem adequada.
 
 ## Manutenção
 ### Estória
-> **Eu, como** operador (usuário) do sistema IBM Shop,  
-> **Quero** realizar a manutenção dos produtos no sistema IBM Shop.
+> **Eu, como** operador (usuário) do sistema,  
+> **Quero** realizar a manutenção dos produtos no sistema.
 
 ### Cenários
 #### Cenário 1: Cadastrar Produto
