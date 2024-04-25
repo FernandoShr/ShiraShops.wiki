@@ -5,9 +5,9 @@
 ## Consulta
 
 ### Estória
->  **Eu, como** Micro Serviço de Usuário do Sistema de E-commerce IBM,
+>  **Eu, como** Micro Serviço de Usuário do Sistema de E-commerce,
 >
->  **Quero** consultar um usuário e obter todos os dados no sistema IBM Shop.
+>  **Quero** consultar um usuário e obter todos os dados no sistema Shira Shop.
 
 ---
 
@@ -100,9 +100,9 @@ Deve retornar os dados dos usuários e um código de sucesso.
 ## Manutenção
 
 ### Estória
->  **Eu, como** operador (Usuário) do Sistema de E-commerce IBM Shop,
+>  **Eu, como** operador (Usuário) do Sistema de E-commerce,
 >
->  **Quero** realizar, via tela, manutenção de usuário no Sistema IBM Shop.
+>  **Quero** realizar, via tela, manutenção de usuário no Sistema.
 
 ---
 
