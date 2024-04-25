@@ -4,8 +4,8 @@
 
 ## Consulta
 ### Estória
-> **Eu, como** Usuário do Sistema E-commerce IBM Shop,  
-> **Quero** consultar uma subcategoria e obter todos os dados no sistema IBM Shop.
+> **Eu, como** Usuário do Sistema E-commerce,  
+> **Quero** consultar uma subcategoria e obter todos os dados no sistema.
 
 ---
 ### Cenários
@@ -68,8 +68,8 @@ Deve retornar um código de erro e uma mensagem adequada.
 
 ## Manutenção
 ### Estória
-> **Eu, como** Usuário do Sistema E-commerce IBM Shop,  
-> **Quero** realizar a manutenção das subcategorias do sistema IBM Shop.
+> **Eu, como** Usuário do Sistema E-commerce,  
+> **Quero** realizar a manutenção das subcategorias do sistema.
 
 ---
 
